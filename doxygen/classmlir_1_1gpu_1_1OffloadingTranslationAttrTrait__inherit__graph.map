@@ -1,0 +1,4 @@
+<map id="mlir::gpu::OffloadingTranslationAttrTrait&lt; ConcreteType &gt;" name="mlir::gpu::OffloadingTranslationAttrTrait&lt; ConcreteType &gt;">
+<area shape="rect" id="node1" title="Name of the object property that holds options for the just&#45;in&#45;time (JIT) compiler of the runtime." alt="" coords="27,109,254,151"/>
+<area shape="rect" id="node2" href="$classmlir_1_1detail_1_1StorageUserTraitBase.html" title="Helper class for implementing traits for storage classes." alt="" coords="5,5,276,61"/>
+</map>

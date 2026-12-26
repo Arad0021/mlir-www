@@ -1,0 +1,7 @@
+<map id="mlir::detail::DialectInterfaceBase&lt; ConcreteType, BaseT &gt;" name="mlir::detail::DialectInterfaceBase&lt; ConcreteType, BaseT &gt;">
+<area shape="rect" id="node1" title="The base class used for all derived interface types." alt="" coords="116,43,336,84"/>
+<area shape="rect" id="node3" href="$classmlir_1_1CallbackModelRegistry.html" title="Stores the C API callbacks of ModelT, the callback model of one op interface, for the operations of o..." alt="" coords="384,5,637,47"/>
+<area shape="rect" id="node4" href="$classmlir_1_1ResourceBlobManagerDialectInterface.html" title="This class implements a dialect interface that provides common functionality for interacting with a r..." alt="" coords="395,71,626,127"/>
+<area shape="rect" id="node2" href="$classBaseT.html" title=" " alt="" coords="5,50,68,77"/>
+<area shape="rect" id="node5" href="$classmlir_1_1ResourceBlobManagerDialectInterfaceBase.html" title="This class provides a base class for dialects implementing the resource blob interface." alt="" coords="685,79,928,120"/>
+</map>
