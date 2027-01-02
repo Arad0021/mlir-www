@@ -1,0 +1,5 @@
+<map id="mlir::LLVM::VerifyCallCaptureAttrs&lt; ConcreteOp &gt;" name="mlir::LLVM::VerifyCallCaptureAttrs&lt; ConcreteOp &gt;">
+<area shape="rect" id="node1" title="Verify capture attributes on calls and intrinsics with argument dictionaries." alt="" coords="17,229,228,271"/>
+<area shape="rect" id="node2" href="$classmlir_1_1OpTrait_1_1TraitBase.html" title=" " alt="" coords="5,124,240,180"/>
+<area shape="rect" id="node3" href="$classmlir_1_1OpTrait_1_1TraitBase.html" title="Helper class for implementing traits." alt="" coords="19,5,226,47"/>
+</map>

@@ -1,0 +1,5 @@
+<map id="mlir::CallbackModelRegistry&lt; ConcreteT, ModelT, CallbacksT &gt;" name="mlir::CallbackModelRegistry&lt; ConcreteT, ModelT, CallbacksT &gt;">
+<area shape="rect" id="node1" title="Stores the C API callbacks of ModelT, the callback model of one op interface, for the operations of o..." alt="" coords="5,169,259,211"/>
+<area shape="rect" id="node2" href="$classmlir_1_1detail_1_1DialectInterfaceBase.html" title="The base class used for all derived interface types." alt="" coords="49,80,215,121"/>
+<area shape="rect" id="node3" href="$classBaseT.html" title=" " alt="" coords="101,5,163,32"/>
+</map>

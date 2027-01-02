@@ -1,0 +1,224 @@
+<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
+<area shape="rect" id="node1" href="$classmlir_1_1Attribute.html" title="Attributes are known&#45;constant values of operations." alt="" coords="27,183,141,209"/>
+<area shape="rect" id="node2" href="$classmlir_1_1detail_1_1Interface.html" title=" " alt="" coords="223,310,442,381"/>
+<area shape="rect" id="node4" href="$classmlir_1_1detail_1_1StorageUserBase.html" title=" " alt="" coords="211,405,455,475"/>
+<area shape="rect" id="node6" href="$classmlir_1_1BoolAttr.html" title="Special case of IntegerAttr to represent boolean integers, i.e., signless i1 integers." alt="" coords="278,5,387,32"/>
+<area shape="rect" id="node7" href="$classmlir_1_1DenseElementsAttr.html" title="An attribute that represents a reference to a dense vector or tensor object." alt="" coords="241,56,424,83"/>
+<area shape="rect" id="node9" href="$classmlir_1_1LLVM_1_1DINodeAttr.html" title="This class represents the base attribute for all debug info attributes." alt="" coords="247,107,418,133"/>
+<area shape="rect" id="node14" href="$classmlir_1_1LLVM_1_1TBAANodeAttr.html" title="Base class for LLVM attributes participating in the TBAA graph." alt="" coords="237,157,428,184"/>
+<area shape="rect" id="node15" href="$classmlir_1_1LocationAttr.html" title="Location objects represent source locations information in MLIR." alt="" coords="265,208,400,235"/>
+<area shape="rect" id="node16" href="$classmlir_1_1acc_1_1VariableInfoAttr.html" title="Base attribute class for language&#45;specific variable information carried through the OpenACC type inte..." alt="" coords="239,259,427,285"/>
+<area shape="rect" id="node3" href="$classmlir_1_1AttributeInterface.html" title="This class represents the base of an attribute interface." alt="" coords="590,325,773,366"/>
+<area shape="rect" id="node5" href="$classmlir_1_1DistinctAttr.html" title="An attribute that associates a referenced attribute with a unique identifier." alt="" coords="616,427,747,453"/>
+<area shape="rect" id="node8" href="$classmlir_1_1SplatElementsAttr.html" title="An attribute that represents a reference to a splat vector or tensor constant, meaning all of the ele..." alt="" coords="594,31,769,57"/>
+<area shape="rect" id="node10" href="$classmlir_1_1LLVM_1_1DIScopeAttr.html" title="This class represents a LLVM attribute that describes a debug info scope." alt="" coords="594,183,769,209"/>
+<area shape="rect" id="node12" href="$classmlir_1_1LLVM_1_1DITypeAttr.html" title="This class represents a LLVM attribute that describes a debug info type." alt="" coords="598,81,765,108"/>
+<area shape="rect" id="node13" href="$classmlir_1_1LLVM_1_1DIVariableAttr.html" title="This class represents a LLVM attribute that describes a debug info variable." alt="" coords="587,132,776,159"/>
+<area shape="rect" id="node11" href="$classmlir_1_1LLVM_1_1DILocalScopeAttr.html" title="This class represents a LLVM attribute that describes a local debug info scope." alt="" coords="925,183,1134,209"/>
+<area shape="rect" id="node17" href="$classmlir_1_1StorageUniquer_1_1BaseStorage.html" title="This class acts as the base storage that all storage classes must derived from." alt="" coords="5,5255,163,5297"/>
+<area shape="rect" id="node18" href="$classmlir_1_1AttributeStorage.html" title="Base storage class appearing in an attribute." alt="" coords="251,4103,414,4129"/>
+<area shape="rect" id="node31" href="$classmlir_1_1GenericLatticeAnchor.html" title="Abstract class for generic lattice anchor." alt="" coords="235,4831,430,4857"/>
+<area shape="rect" id="node35" href="$structmlir_1_1ProgramPoint.html" title="Program point represents a specific location in the execution of a program." alt="" coords="261,4780,405,4807"/>
+<area shape="rect" id="node36" href="$classmlir_1_1TypeStorage.html" title="Base storage class appearing in a Type." alt="" coords="265,5201,401,5228"/>
+<area shape="rect" id="node61" href="$structmlir_1_1detail_1_1AffineExprStorage.html" title="Base storage class appearing in an affine expression." alt="" coords="249,5922,417,5963"/>
+<area shape="rect" id="node65" href="$structmlir_1_1detail_1_1AffineMapStorage.html" title=" " alt="" coords="573,3701,790,3728"/>
+<area shape="rect" id="node66" href="$structmlir_1_1detail_1_1IntegerSetStorage.html" title=" " alt="" coords="249,5318,417,5359"/>
+<area shape="rect" id="node67" href="$classmlir_1_1pdl__to__pdl__interp_1_1Position.html" title="A position describes a value on the input IR on which a predicate may be applied, such as an operatio..." alt="" coords="249,6585,417,6626"/>
+<area shape="rect" id="node92" href="$classmlir_1_1pdl__to__pdl__interp_1_1Qualifier.html" title="An ordinal predicate consists of a &quot;Question&quot; and a set of acceptable &quot;Answers&quot; (later converted to o..." alt="" coords="249,7970,417,8011"/>
+<area shape="rect" id="node125" href="$structmlir_1_1pdll_1_1ast_1_1Type_1_1Storage.html" title=" " alt="" coords="259,9166,406,9207"/>
+<area shape="rect" id="node19" href="$classmlir_1_1detail_1_1DataLayoutEntryAttrStorage.html" title=" " alt="" coords="593,4226,769,4267"/>
+<area shape="rect" id="node20" href="$structmlir_1_1detail_1_1DenseElementsAttributeStorage.html" title="An attribute representing a reference to a dense vector or tensor object." alt="" coords="580,4291,783,4333"/>
+<area shape="rect" id="node23" href="$structmlir_1_1detail_1_1DistinctAttrStorage.html" title="An attribute to store a distinct reference to another attribute." alt="" coords="594,4357,769,4398"/>
+<area shape="rect" id="node24" href="$structmlir_1_1detail_1_1DynamicAttrStorage.html" title="Storage of DynamicAttr." alt="" coords="590,3818,773,3859"/>
+<area shape="rect" id="node25" href="$structmlir_1_1detail_1_1FileLineColRangeAttrStorage.html" title=" " alt="" coords="595,3753,767,3794"/>
+<area shape="rect" id="node26" href="$structmlir_1_1detail_1_1StringAttrStorage.html" title=" " alt="" coords="600,3883,763,3925"/>
+<area shape="rect" id="node27" href="$structmlir_1_1spirv_1_1detail_1_1InterfaceVarABIAttributeStorage.html" title=" " alt="" coords="587,3949,775,4005"/>
+<area shape="rect" id="node28" href="$structmlir_1_1spirv_1_1detail_1_1TargetEnvAttributeStorage.html" title=" " alt="" coords="581,4030,782,4071"/>
+<area shape="rect" id="node29" href="$structmlir_1_1spirv_1_1detail_1_1VerCapExtAttributeStorage.html" title=" " alt="" coords="579,4095,783,4137"/>
+<area shape="rect" id="node30" href="$structmlir_1_1vector_1_1detail_1_1BitmaskEnumStorage.html" title=" " alt="" coords="596,4161,767,4202"/>
+<area shape="rect" id="node21" href="$structmlir_1_1detail_1_1DenseStringElementsAttrStorage.html" title="An attribute representing a reference to a dense vector or tensor object containing strings." alt="" coords="939,4259,1119,4301"/>
+<area shape="rect" id="node22" href="$structmlir_1_1detail_1_1DenseTypedElementsAttrStorage.html" title="An attribute representing a reference to a dense vector or tensor object." alt="" coords="939,4325,1119,4366"/>
+<area shape="rect" id="node32" href="$classmlir_1_1GenericLatticeAnchorBase.html" title=" " alt="" coords="584,4423,779,4479"/>
+<area shape="rect" id="node34" href="$classmlir_1_1GenericLatticeAnchorBase.html" title="Base class for generic lattice anchor based on a concrete lattice anchor type and a content key." alt="" coords="584,4503,779,4545"/>
+<area shape="rect" id="node33" href="$classmlir_1_1dataflow_1_1CFGEdge.html" title="This lattice anchor represents a control&#45;flow edge between a block and one of its successors." alt="" coords="940,4437,1119,4464"/>
+<area shape="rect" id="node37" href="$structmlir_1_1LLVM_1_1detail_1_1LLVMStructTypeStorage.html" title="Type storage for LLVM structure types." alt="" coords="590,5063,773,5105"/>
+<area shape="rect" id="node38" href="$structmlir_1_1LLVM_1_1detail_1_1LLVMTypeAndSizeStorage.html" title="Common storage used for LLVM dialect types that need an element type and a number: arrays,..." alt="" coords="583,5129,779,5170"/>
+<area shape="rect" id="node39" href="$structmlir_1_1detail_1_1DynamicTypeStorage.html" title="Storage of DynamicType." alt="" coords="587,5194,776,5235"/>
+<area shape="rect" id="node40" href="$structmlir_1_1detail_1_1FunctionTypeStorage.html" title="Function Type Storage and Uniquing." alt="" coords="588,5573,775,5614"/>
+<area shape="rect" id="node41" href="$structmlir_1_1detail_1_1IntegerTypeStorage.html" title="Integer Type Storage and Uniquing." alt="" coords="593,5259,770,5301"/>
+<area shape="rect" id="node42" href="$structmlir_1_1detail_1_1TupleTypeStorage.html" title="A type representing a collection of other types." alt="" coords="574,4569,789,4596"/>
+<area shape="rect" id="node43" href="$structmlir_1_1gpu_1_1MMAMatrixStorageType.html" title="MMAMatrixType storage and uniquing." alt="" coords="560,5325,803,5352"/>
+<area shape="rect" id="node44" href="$structmlir_1_1quant_1_1detail_1_1QuantileTypeStorage.html" title=" " alt="" coords="599,5377,764,5418"/>
+<area shape="rect" id="node45" href="$structmlir_1_1quant_1_1detail_1_1QuantizedTypeStorage.html" title=" " alt="" coords="593,5442,769,5483"/>
+<area shape="rect" id="node51" href="$structspirv_1_1detail_1_1ArrayTypeStorage.html" title=" " alt="" coords="609,5507,754,5549"/>
+<area shape="rect" id="node52" href="$structspirv_1_1detail_1_1CooperativeMatrixTypeStorage.html" title=" " alt="" coords="566,5638,797,5679"/>
+<area shape="rect" id="node53" href="$structspirv_1_1detail_1_1ImageTypeStorage.html" title=" " alt="" coords="606,5703,757,5745"/>
+<area shape="rect" id="node54" href="$structspirv_1_1detail_1_1MatrixTypeStorage.html" title=" " alt="" coords="605,5769,757,5810"/>
+<area shape="rect" id="node55" href="$structspirv_1_1detail_1_1PointerTypeStorage.html" title=" " alt="" coords="603,4671,759,4713"/>
+<area shape="rect" id="node56" href="$structspirv_1_1detail_1_1RuntimeArrayTypeStorage.html" title=" " alt="" coords="581,4737,781,4778"/>
+<area shape="rect" id="node57" href="$structspirv_1_1detail_1_1SampledImageTypeStorage.html" title=" " alt="" coords="577,4802,785,4843"/>
+<area shape="rect" id="node58" href="$structspirv_1_1detail_1_1StructTypeStorage.html" title="Type storage for SPIR&#45;V structure types:" alt="" coords="607,4867,755,4909"/>
+<area shape="rect" id="node59" href="$structspirv_1_1detail_1_1TensorArmTypeStorage.html" title=" " alt="" coords="592,4933,771,4974"/>
+<area shape="rect" id="node60" href="$structspirv_1_1detail_1_1UntypedPointerTypeStorage.html" title=" " alt="" coords="576,4998,787,5039"/>
+<area shape="rect" id="node46" href="$structmlir_1_1quant_1_1detail_1_1AnyQuantizedTypeStorage.html" title=" " alt="" coords="929,5581,1130,5622"/>
+<area shape="rect" id="node47" href="$structmlir_1_1quant_1_1detail_1_1CalibratedQuantizedTypeStorage.html" title=" " alt="" coords="908,5289,1151,5330"/>
+<area shape="rect" id="node48" href="$structmlir_1_1quant_1_1detail_1_1UniformQuantizedPerAxisTypeStorage.html" title=" " alt="" coords="915,5355,1143,5411"/>
+<area shape="rect" id="node49" href="$structmlir_1_1quant_1_1detail_1_1UniformQuantizedSubChannelTypeStorage.html" title=" " alt="" coords="916,5435,1143,5491"/>
+<area shape="rect" id="node50" href="$structmlir_1_1quant_1_1detail_1_1UniformQuantizedTypeStorage.html" title=" " alt="" coords="915,5515,1144,5557"/>
+<area shape="rect" id="node62" href="$structmlir_1_1detail_1_1AffineBinaryOpExprStorage.html" title="A binary operation appearing in an affine expression." alt="" coords="591,5886,772,5927"/>
+<area shape="rect" id="node63" href="$structmlir_1_1detail_1_1AffineConstantExprStorage.html" title="An integer constant appearing in affine expression." alt="" coords="583,5951,780,5993"/>
+<area shape="rect" id="node64" href="$structmlir_1_1detail_1_1AffineDimExprStorage.html" title="A dimensional or symbolic identifier appearing in an affine expression." alt="" coords="584,6017,779,6058"/>
+<area shape="rect" id="node68" href="$classmlir_1_1pdl__to__pdl__interp_1_1PredicateBase.html" title=" " alt="" coords="576,6082,787,6153"/>
+<area shape="rect" id="node70" href="$classmlir_1_1pdl__to__pdl__interp_1_1PredicateBase.html" title=" " alt="" coords="535,6177,827,6247"/>
+<area shape="rect" id="node72" href="$classmlir_1_1pdl__to__pdl__interp_1_1PredicateBase.html" title=" " alt="" coords="560,6271,803,6342"/>
+<area shape="rect" id="node74" href="$classmlir_1_1pdl__to__pdl__interp_1_1PredicateBase.html" title=" " alt="" coords="533,6366,830,6437"/>
+<area shape="rect" id="node76" href="$classmlir_1_1pdl__to__pdl__interp_1_1PredicateBase.html" title=" " alt="" coords="537,6461,825,6531"/>
+<area shape="rect" id="node78" href="$classmlir_1_1pdl__to__pdl__interp_1_1PredicateBase.html" title=" " alt="" coords="555,6555,808,6655"/>
+<area shape="rect" id="node80" href="$classmlir_1_1pdl__to__pdl__interp_1_1PredicateBase.html" title=" " alt="" coords="509,6679,854,6750"/>
+<area shape="rect" id="node82" href="$classmlir_1_1pdl__to__pdl__interp_1_1PredicateBase.html" title=" " alt="" coords="569,6774,794,6845"/>
+<area shape="rect" id="node84" href="$classmlir_1_1pdl__to__pdl__interp_1_1PredicateBase.html" title=" " alt="" coords="542,6869,821,6939"/>
+<area shape="rect" id="node86" href="$classmlir_1_1pdl__to__pdl__interp_1_1PredicateBase.html" title=" " alt="" coords="555,6963,808,7063"/>
+<area shape="rect" id="node88" href="$classmlir_1_1pdl__to__pdl__interp_1_1PredicateBase.html" title=" " alt="" coords="562,7087,801,7158"/>
+<area shape="rect" id="node90" href="$classmlir_1_1pdl__to__pdl__interp_1_1PredicateBase.html" title=" " alt="" coords="531,7182,832,7253"/>
+<area shape="rect" id="node69" href="$structmlir_1_1pdl__to__pdl__interp_1_1TypeLiteralPosition.html" title="A position describing a literal type or type range." alt="" coords="945,6097,1113,6138"/>
+<area shape="rect" id="node71" href="$structmlir_1_1pdl__to__pdl__interp_1_1OperandPosition.html" title="A position describing an operand of an operation." alt="" coords="945,6191,1113,6233"/>
+<area shape="rect" id="node73" href="$structmlir_1_1pdl__to__pdl__interp_1_1UsersPosition.html" title="A position describing the users of a value or a range of values." alt="" coords="945,6286,1113,6327"/>
+<area shape="rect" id="node75" href="$structmlir_1_1pdl__to__pdl__interp_1_1AttributePosition.html" title="A position describing an attribute of an operation." alt="" coords="945,6381,1113,6422"/>
+<area shape="rect" id="node77" href="$structmlir_1_1pdl__to__pdl__interp_1_1ForEachPosition.html" title="A position describing an iterative choice of an operation." alt="" coords="945,6475,1113,6517"/>
+<area shape="rect" id="node79" href="$structmlir_1_1pdl__to__pdl__interp_1_1OperandGroupPosition.html" title="A position describing an operand group of an operation." alt="" coords="941,6585,1117,6626"/>
+<area shape="rect" id="node81" href="$structmlir_1_1pdl__to__pdl__interp_1_1ConstraintPosition.html" title="A position describing the result of a native constraint." alt="" coords="945,6694,1113,6735"/>
+<area shape="rect" id="node83" href="$structmlir_1_1pdl__to__pdl__interp_1_1TypePosition.html" title="A position describing the result type of an entity, i.e." alt="" coords="945,6789,1113,6830"/>
+<area shape="rect" id="node85" href="$structmlir_1_1pdl__to__pdl__interp_1_1ResultPosition.html" title="A position describing a result of an operation." alt="" coords="945,6883,1113,6925"/>
+<area shape="rect" id="node87" href="$structmlir_1_1pdl__to__pdl__interp_1_1ResultGroupPosition.html" title="A position describing a result group of an operation." alt="" coords="945,6993,1113,7034"/>
+<area shape="rect" id="node89" href="$structmlir_1_1pdl__to__pdl__interp_1_1AttributeLiteralPosition.html" title="A position describing a literal attribute." alt="" coords="939,7102,1119,7143"/>
+<area shape="rect" id="node91" href="$structmlir_1_1pdl__to__pdl__interp_1_1OperationPosition.html" title="An operation position describes an operation node in the IR." alt="" coords="945,7197,1113,7238"/>
+<area shape="rect" id="node93" href="$classmlir_1_1pdl__to__pdl__interp_1_1PredicateBase.html" title=" " alt="" coords="573,7671,790,7742"/>
+<area shape="rect" id="node95" href="$classmlir_1_1pdl__to__pdl__interp_1_1PredicateBase.html" title=" " alt="" coords="542,7766,821,7837"/>
+<area shape="rect" id="node97" href="$classmlir_1_1pdl__to__pdl__interp_1_1PredicateBase.html" title=" " alt="" coords="547,7861,815,7931"/>
+<area shape="rect" id="node99" href="$classmlir_1_1pdl__to__pdl__interp_1_1PredicateBase.html" title=" " alt="" coords="556,7955,807,8026"/>
+<area shape="rect" id="node101" href="$classmlir_1_1pdl__to__pdl__interp_1_1PredicateBase.html" title=" " alt="" coords="570,8050,793,8121"/>
+<area shape="rect" id="node103" href="$classmlir_1_1pdl__to__pdl__interp_1_1PredicateBase.html" title=" " alt="" coords="551,8145,811,8215"/>
+<area shape="rect" id="node105" href="$classmlir_1_1pdl__to__pdl__interp_1_1PredicateBase.html" title=" " alt="" coords="548,8240,815,8325"/>
+<area shape="rect" id="node107" href="$classmlir_1_1pdl__to__pdl__interp_1_1PredicateBase.html" title=" " alt="" coords="570,8350,793,8421"/>
+<area shape="rect" id="node109" href="$classmlir_1_1pdl__to__pdl__interp_1_1PredicateBase.html" title=" " alt="" coords="554,8445,809,8515"/>
+<area shape="rect" id="node111" href="$classmlir_1_1pdl__to__pdl__interp_1_1PredicateBase.html" title=" " alt="" coords="553,8539,810,8610"/>
+<area shape="rect" id="node113" href="$classmlir_1_1pdl__to__pdl__interp_1_1PredicateBase.html" title=" " alt="" coords="556,8634,807,8705"/>
+<area shape="rect" id="node115" href="$classmlir_1_1pdl__to__pdl__interp_1_1PredicateBase.html" title=" " alt="" coords="503,8729,860,8815"/>
+<area shape="rect" id="node117" href="$classmlir_1_1pdl__to__pdl__interp_1_1PredicateBase.html" title=" " alt="" coords="547,7277,815,7347"/>
+<area shape="rect" id="node119" href="$classmlir_1_1pdl__to__pdl__interp_1_1PredicateBase.html" title=" " alt="" coords="558,7371,805,7442"/>
+<area shape="rect" id="node121" href="$classmlir_1_1pdl__to__pdl__interp_1_1PredicateBase.html" title=" " alt="" coords="541,7467,821,7552"/>
+<area shape="rect" id="node123" href="$classmlir_1_1pdl__to__pdl__interp_1_1PredicateBase.html" title=" " alt="" coords="566,7577,797,7647"/>
+<area shape="rect" id="node94" href="$structmlir_1_1pdl__to__pdl__interp_1_1TrueAnswer.html" title="An Answer representing a boolean true value." alt="" coords="945,7686,1113,7727"/>
+<area shape="rect" id="node96" href="$structmlir_1_1pdl__to__pdl__interp_1_1OperationNameQuestion.html" title="Compare the name of an operation with a known value." alt="" coords="934,7781,1125,7822"/>
+<area shape="rect" id="node98" href="$structmlir_1_1pdl__to__pdl__interp_1_1OperationNameAnswer.html" title="An Answer representing an OperationName value." alt="" coords="939,7875,1120,7917"/>
+<area shape="rect" id="node100" href="$structmlir_1_1pdl__to__pdl__interp_1_1EqualToQuestion.html" title="Compare the equality of two values." alt="" coords="945,7970,1113,8011"/>
+<area shape="rect" id="node102" href="$structmlir_1_1pdl__to__pdl__interp_1_1TypeAnswer.html" title="An Answer representing a Type value." alt="" coords="945,8065,1113,8106"/>
+<area shape="rect" id="node104" href="$structmlir_1_1pdl__to__pdl__interp_1_1IsNotNullQuestion.html" title="Compare a positional value with null, i.e. check if it exists." alt="" coords="945,8159,1113,8201"/>
+<area shape="rect" id="node106" href="$structmlir_1_1pdl__to__pdl__interp_1_1ResultCountAtLeastQuestion.html" title=" " alt="" coords="921,8262,1137,8303"/>
+<area shape="rect" id="node108" href="$structmlir_1_1pdl__to__pdl__interp_1_1FalseAnswer.html" title="An Answer representing a boolean &#39;false&#39; value." alt="" coords="945,8365,1113,8406"/>
+<area shape="rect" id="node110" href="$structmlir_1_1pdl__to__pdl__interp_1_1ResultCountQuestion.html" title="Compare the number of results of an operation with a known value." alt="" coords="945,8459,1113,8501"/>
+<area shape="rect" id="node112" href="$structmlir_1_1pdl__to__pdl__interp_1_1AttributeQuestion.html" title="Compare an Attribute to a constant value." alt="" coords="945,8554,1113,8595"/>
+<area shape="rect" id="node114" href="$structmlir_1_1pdl__to__pdl__interp_1_1UnsignedAnswer.html" title="An Answer representing an unsigned value." alt="" coords="945,8649,1113,8690"/>
+<area shape="rect" id="node116" href="$structmlir_1_1pdl__to__pdl__interp_1_1ConstraintQuestion.html" title="Apply a parameterized constraint to multiple position values and possibly produce results." alt="" coords="945,8751,1113,8793"/>
+<area shape="rect" id="node118" href="$structmlir_1_1pdl__to__pdl__interp_1_1OperandCountQuestion.html" title="Compare the number of operands of an operation with a known value." alt="" coords="939,7291,1120,7333"/>
+<area shape="rect" id="node120" href="$structmlir_1_1pdl__to__pdl__interp_1_1AttributeAnswer.html" title="An Answer representing an Attribute value." alt="" coords="945,7386,1113,7427"/>
+<area shape="rect" id="node122" href="$structmlir_1_1pdl__to__pdl__interp_1_1OperandCountAtLeastQuestion.html" title=" " alt="" coords="914,7489,1145,7530"/>
+<area shape="rect" id="node124" href="$structmlir_1_1pdl__to__pdl__interp_1_1TypeQuestion.html" title="Compare the type of an attribute or value with a known type." alt="" coords="945,7591,1113,7633"/>
+<area shape="rect" id="node126" href="$structmlir_1_1pdll_1_1ast_1_1detail_1_1TypeStorageBase.html" title=" " alt="" coords="570,8839,793,8895"/>
+<area shape="rect" id="node128" href="$structmlir_1_1pdll_1_1ast_1_1detail_1_1TypeStorageBase.html" title=" " alt="" coords="563,8919,800,8975"/>
+<area shape="rect" id="node130" href="$structmlir_1_1pdll_1_1ast_1_1detail_1_1TypeStorageBase.html" title=" " alt="" coords="574,8999,789,9055"/>
+<area shape="rect" id="node132" href="$structmlir_1_1pdll_1_1ast_1_1detail_1_1TypeStorageBase.html" title=" " alt="" coords="567,9079,795,9135"/>
+<area shape="rect" id="node134" href="$structmlir_1_1pdll_1_1ast_1_1detail_1_1TypeStorageBase.html" title=" " alt="" coords="569,9159,793,9215"/>
+<area shape="rect" id="node136" href="$structmlir_1_1pdll_1_1ast_1_1detail_1_1TypeStorageBase.html" title=" " alt="" coords="548,9239,815,9310"/>
+<area shape="rect" id="node138" href="$structmlir_1_1pdll_1_1ast_1_1detail_1_1TypeStorageBase.html" title=" " alt="" coords="540,9334,823,9375"/>
+<area shape="rect" id="node140" href="$structmlir_1_1pdll_1_1ast_1_1detail_1_1TypeStorageBase.html" title=" " alt="" coords="560,9399,803,9470"/>
+<area shape="rect" id="node142" href="$structmlir_1_1pdll_1_1ast_1_1detail_1_1TypeStorageBase.html" title="A utility CRTP base class that defines many of the necessary utilities for defining a PDLL AST Type." alt="" coords="568,9495,795,9551"/>
+<area shape="rect" id="node143" href="$structmlir_1_1pdll_1_1ast_1_1detail_1_1TypeStorageBase_3_01ConcreteT_00_01void_01_4.html" title="A specialization of the storage base for singleton types." alt="" coords="568,9575,795,9631"/>
+<area shape="rect" id="node127" href="$structmlir_1_1pdll_1_1ast_1_1detail_1_1ValueTypeStorage.html" title=" " alt="" coords="953,8846,1106,8887"/>
+<area shape="rect" id="node129" href="$structmlir_1_1pdll_1_1ast_1_1detail_1_1RewriteTypeStorage.html" title=" " alt="" coords="949,8926,1109,8967"/>
+<area shape="rect" id="node131" href="$structmlir_1_1pdll_1_1ast_1_1detail_1_1AttributeTypeStorage.html" title=" " alt="" coords="946,9006,1113,9047"/>
+<area shape="rect" id="node133" href="$structmlir_1_1pdll_1_1ast_1_1detail_1_1RangeTypeStorage.html" title=" " alt="" coords="953,9086,1106,9127"/>
+<area shape="rect" id="node135" href="$structmlir_1_1pdll_1_1ast_1_1detail_1_1ConstraintTypeStorage.html" title=" " alt="" coords="941,9166,1118,9207"/>
+<area shape="rect" id="node137" href="$structmlir_1_1pdll_1_1ast_1_1detail_1_1TupleTypeStorage.html" title=" " alt="" coords="953,9254,1106,9295"/>
+<area shape="rect" id="node139" href="$structmlir_1_1pdll_1_1ast_1_1detail_1_1TypeTypeStorage.html" title=" " alt="" coords="953,9334,1106,9375"/>
+<area shape="rect" id="node141" href="$structmlir_1_1pdll_1_1ast_1_1detail_1_1OperationTypeStorage.html" title=" " alt="" coords="942,9414,1117,9455"/>
+<area shape="rect" id="node144" href="$classBaseT.html" title=" " alt="" coords="53,2208,115,2235"/>
+<area shape="rect" id="node145" href="$classmlir_1_1PassWrapper.html" title="This class provides a CRTP wrapper around a base pass class to define several necessary utility metho..." alt="" coords="257,2070,408,2111"/>
+<area shape="rect" id="node146" href="$classmlir_1_1detail_1_1AsmParserImpl.html" title="This class provides the implementation of the generic parser methods within AsmParser." alt="" coords="233,2135,432,2177"/>
+<area shape="rect" id="node147" href="$classmlir_1_1detail_1_1DialectInterfaceBase.html" title="The base class used for all derived interface types." alt="" coords="223,2201,443,2242"/>
+<area shape="rect" id="node151" href="$classmlir_1_1detail_1_1StorageUserBase.html" title="Utility class for implementing users of storage classes uniqued by a StorageUniquer." alt="" coords="228,1316,437,1372"/>
+<area shape="rect" id="node181" href="$classmlir_1_1pdl__to__pdl__interp_1_1PredicateBase.html" title="Base class for all predicates, used to allow efficient pointer comparison." alt="" coords="229,2267,437,2323"/>
+<area shape="rect" id="node182" href="$classmlir_1_1pdl__to__pdl__interp_1_1PredicateBase_3_01ConcreteT_00_01BaseT_00_01void_00_01Kind_01_4.html" title="Base storage for simple predicates that only unique with the kind." alt="" coords="229,2347,437,2403"/>
+<area shape="rect" id="node183" href="$classmlir_1_1pdll_1_1ast_1_1Node_1_1NodeBase.html" title="This CRTP class provides several utilies when defining new AST nodes." alt="" coords="241,2959,424,3001"/>
+<area shape="rect" id="node148" href="$classmlir_1_1CallbackModelRegistry.html" title="Stores the C API callbacks of ModelT, the callback model of one op interface, for the operations of o..." alt="" coords="555,2167,808,2209"/>
+<area shape="rect" id="node149" href="$classmlir_1_1ResourceBlobManagerDialectInterface.html" title="This class implements a dialect interface that provides common functionality for interacting with a r..." alt="" coords="580,2233,783,2274"/>
+<area shape="rect" id="node150" href="$classmlir_1_1ResourceBlobManagerDialectInterfaceBase.html" title="This class provides a base class for dialects implementing the resource blob interface." alt="" coords="908,2231,1151,2273"/>
+<area shape="rect" id="node152" href="$classmlir_1_1DynamicAttr.html" title="A dynamic attribute instance." alt="" coords="612,1280,751,1307"/>
+<area shape="rect" id="node153" href="$classmlir_1_1DynamicType.html" title="A dynamic type instance." alt="" coords="609,1331,753,1357"/>
+<area shape="rect" id="node154" href="$classmlir_1_1gpu_1_1AsyncTokenType.html" title=" " alt="" coords="584,1381,779,1408"/>
+<area shape="rect" id="node155" href="$classmlir_1_1gpu_1_1MMAMatrixType.html" title="MMAMatrix represents a matrix held by a subgroup for matrix&#45;matrix multiply accumulate operations." alt="" coords="585,1432,778,1459"/>
+<area shape="rect" id="node156" href="$classmlir_1_1gpu_1_1NamedBarrierType.html" title=" " alt="" coords="577,1483,786,1509"/>
+<area shape="rect" id="node157" href="$classmlir_1_1gpu_1_1SparseDnTensorHandleType.html" title=" " alt="" coords="585,1534,777,1575"/>
+<area shape="rect" id="node158" href="$classmlir_1_1gpu_1_1SparseSpGEMMOpHandleType.html" title=" " alt="" coords="577,1599,785,1641"/>
+<area shape="rect" id="node159" href="$classmlir_1_1gpu_1_1SparseSpMatHandleType.html" title=" " alt="" coords="557,1665,806,1692"/>
+<area shape="rect" id="node160" href="$classmlir_1_1quant_1_1AnyQuantizedType.html" title="A quantized type that maps storage to/from expressed types in an unspecified way." alt="" coords="570,1716,793,1743"/>
+<area shape="rect" id="node161" href="$classmlir_1_1quant_1_1CalibratedQuantizedType.html" title="A quantized type that infers its range from given min/max values." alt="" coords="549,1767,813,1793"/>
+<area shape="rect" id="node162" href="$classmlir_1_1quant_1_1QuantileType.html" title=" " alt="" coords="588,1817,775,1844"/>
+<area shape="rect" id="node163" href="$classmlir_1_1quant_1_1UniformQuantizedPerAxisType.html" title="Represents per&#45;axis (also known as per&#45;channel quantization)." alt="" coords="571,1869,791,1910"/>
+<area shape="rect" id="node164" href="$classmlir_1_1quant_1_1UniformQuantizedSubChannelType.html" title="Represents sub&#45;channel (also known as blockwise quantization)." alt="" coords="571,1934,791,1975"/>
+<area shape="rect" id="node165" href="$classmlir_1_1quant_1_1UniformQuantizedType.html" title="Represents a family of uniform, quantized types." alt="" coords="556,2000,807,2027"/>
+<area shape="rect" id="node166" href="$classmlir_1_1spirv_1_1ArrayType.html" title=" " alt="" coords="601,2051,761,2077"/>
+<area shape="rect" id="node167" href="$classmlir_1_1spirv_1_1CooperativeMatrixType.html" title=" " alt="" coords="594,2102,769,2143"/>
+<area shape="rect" id="node168" href="$classmlir_1_1spirv_1_1ImageType.html" title=" " alt="" coords="598,605,765,632"/>
+<area shape="rect" id="node169" href="$classmlir_1_1spirv_1_1InterfaceVarABIAttr.html" title="An attribute that specifies the information regarding the interface variable: descriptor set,..." alt="" coords="594,657,769,698"/>
+<area shape="rect" id="node170" href="$classmlir_1_1spirv_1_1MatrixType.html" title=" " alt="" coords="598,723,765,749"/>
+<area shape="rect" id="node171" href="$classmlir_1_1spirv_1_1NamedBarrierType.html" title=" " alt="" coords="573,773,789,800"/>
+<area shape="rect" id="node172" href="$classmlir_1_1spirv_1_1PointerType.html" title=" " alt="" coords="596,824,767,851"/>
+<area shape="rect" id="node173" href="$classmlir_1_1spirv_1_1RuntimeArrayType.html" title=" " alt="" coords="574,875,789,901"/>
+<area shape="rect" id="node174" href="$classmlir_1_1spirv_1_1SampledImageType.html" title=" " alt="" coords="570,925,793,952"/>
+<area shape="rect" id="node175" href="$classmlir_1_1spirv_1_1SamplerType.html" title=" " alt="" coords="592,976,771,1003"/>
+<area shape="rect" id="node176" href="$classmlir_1_1spirv_1_1StructType.html" title="SPIR&#45;V struct type." alt="" coords="600,1027,763,1053"/>
+<area shape="rect" id="node177" href="$classmlir_1_1spirv_1_1TargetEnvAttr.html" title="An attribute that specifies the target version, allowed extensions and capabilities,..." alt="" coords="590,1077,773,1104"/>
+<area shape="rect" id="node178" href="$classmlir_1_1spirv_1_1TensorArmType.html" title="SPIR&#45;V TensorARM Type." alt="" coords="584,1128,779,1155"/>
+<area shape="rect" id="node179" href="$classmlir_1_1spirv_1_1UntypedPointerType.html" title=" " alt="" coords="568,1179,795,1205"/>
+<area shape="rect" id="node180" href="$classmlir_1_1spirv_1_1VerCapExtAttr.html" title="An attribute that specifies the SPIR&#45;V (version, capabilities, extensions) triple." alt="" coords="588,1229,775,1256"/>
+<area shape="rect" id="node184" href="$classmlir_1_1pdll_1_1ast_1_1AttrConstraintDecl.html" title="The class represents an Attribute constraint, and constrains a variable to be an Attribute." alt="" coords="563,2941,799,2968"/>
+<area shape="rect" id="node185" href="$classmlir_1_1pdll_1_1ast_1_1AttributeExpr.html" title="This expression represents a literal MLIR Attribute, and contains the textual assembly format of that..." alt="" coords="580,2992,783,3019"/>
+<area shape="rect" id="node186" href="$classmlir_1_1pdll_1_1ast_1_1CallExpr.html" title="This expression represents a call to a decl, such as a UserConstraintDecl/UserRewriteDecl." alt="" coords="596,3651,767,3677"/>
+<area shape="rect" id="node187" href="$classmlir_1_1pdll_1_1ast_1_1CompoundStmt.html" title="This statement represents a compound statement, which contains a collection of other statements." alt="" coords="573,3195,790,3221"/>
+<area shape="rect" id="node188" href="$classmlir_1_1pdll_1_1ast_1_1DeclRefExpr.html" title="This expression represents a reference to a Decl node." alt="" coords="583,3043,779,3069"/>
+<area shape="rect" id="node189" href="$classmlir_1_1pdll_1_1ast_1_1EraseStmt.html" title="This statement represents the erase statement in PDLL." alt="" coords="590,3093,773,3120"/>
+<area shape="rect" id="node190" href="$classmlir_1_1pdll_1_1ast_1_1LetStmt.html" title="This statement represents a let statement in PDLL." alt="" coords="598,3144,765,3171"/>
+<area shape="rect" id="node191" href="$classmlir_1_1pdll_1_1ast_1_1MemberAccessExpr.html" title="This expression represents a named member or field access of a given parent expression." alt="" coords="559,2301,803,2328"/>
+<area shape="rect" id="node193" href="$classmlir_1_1pdll_1_1ast_1_1Module.html" title="This class represents a top&#45;level AST module." alt="" coords="599,3245,763,3272"/>
+<area shape="rect" id="node194" href="$classmlir_1_1pdll_1_1ast_1_1NamedAttributeDecl.html" title="This Decl represents a NamedAttribute, and contains a string name and attribute value." alt="" coords="557,2352,806,2379"/>
+<area shape="rect" id="node195" href="$classmlir_1_1pdll_1_1ast_1_1OpConstraintDecl.html" title="The class represents an Operation constraint, and constrains a variable to be an Operation." alt="" coords="566,2403,797,2429"/>
+<area shape="rect" id="node196" href="$classmlir_1_1pdll_1_1ast_1_1OpNameDecl.html" title="This Decl represents an OperationName." alt="" coords="580,2453,783,2480"/>
+<area shape="rect" id="node197" href="$classmlir_1_1pdll_1_1ast_1_1OperationExpr.html" title="This expression represents the structural form of an MLIR Operation." alt="" coords="577,3296,786,3323"/>
+<area shape="rect" id="node198" href="$classmlir_1_1pdll_1_1ast_1_1PatternDecl.html" title="This Decl represents a single Pattern." alt="" coords="586,2504,777,2531"/>
+<area shape="rect" id="node199" href="$classmlir_1_1pdll_1_1ast_1_1RangeExpr.html" title="This expression builds a range from a set of element values (which may be ranges themselves)." alt="" coords="588,3347,775,3373"/>
+<area shape="rect" id="node200" href="$classmlir_1_1pdll_1_1ast_1_1ReplaceStmt.html" title="This statement represents the replace statement in PDLL." alt="" coords="582,3397,781,3424"/>
+<area shape="rect" id="node201" href="$classmlir_1_1pdll_1_1ast_1_1ReturnStmt.html" title="This statement represents a return from a &quot;callable&quot; like decl, e.g." alt="" coords="586,2555,777,2581"/>
+<area shape="rect" id="node202" href="$classmlir_1_1pdll_1_1ast_1_1RewriteStmt.html" title="This statement represents an operation rewrite that contains a block of nested rewrite commands." alt="" coords="583,2605,780,2632"/>
+<area shape="rect" id="node203" href="$classmlir_1_1pdll_1_1ast_1_1TupleExpr.html" title="This expression builds a tuple from a set of element values." alt="" coords="592,3448,771,3475"/>
+<area shape="rect" id="node204" href="$classmlir_1_1pdll_1_1ast_1_1TypeConstraintDecl.html" title="The class represents a Type constraint, and constrains a variable to be a Type." alt="" coords="560,2656,803,2683"/>
+<area shape="rect" id="node205" href="$classmlir_1_1pdll_1_1ast_1_1TypeExpr.html" title="This expression represents a literal MLIR Type, and contains the textual assembly format of that type..." alt="" coords="594,2707,769,2733"/>
+<area shape="rect" id="node206" href="$classmlir_1_1pdll_1_1ast_1_1TypeRangeConstraintDecl.html" title="The class represents a TypeRange constraint, and constrains a variable to be a TypeRange." alt="" coords="588,2758,775,2799"/>
+<area shape="rect" id="node207" href="$classmlir_1_1pdll_1_1ast_1_1UserConstraintDecl.html" title="This decl represents a user defined constraint." alt="" coords="560,3499,803,3525"/>
+<area shape="rect" id="node208" href="$classmlir_1_1pdll_1_1ast_1_1UserRewriteDecl.html" title="This decl represents a user defined rewrite." alt="" coords="569,3549,794,3576"/>
+<area shape="rect" id="node209" href="$classmlir_1_1pdll_1_1ast_1_1ValueConstraintDecl.html" title="The class represents a Value constraint, and constrains a variable to be a Value." alt="" coords="557,2824,805,2851"/>
+<area shape="rect" id="node210" href="$classmlir_1_1pdll_1_1ast_1_1ValueRangeConstraintDecl.html" title="The class represents a ValueRange constraint, and constrains a variable to be a ValueRange." alt="" coords="585,2875,778,2917"/>
+<area shape="rect" id="node211" href="$classmlir_1_1pdll_1_1ast_1_1VariableDecl.html" title="This Decl represents the definition of a PDLL variable." alt="" coords="582,3600,781,3627"/>
+<area shape="rect" id="node192" href="$classmlir_1_1pdll_1_1ast_1_1AllResultsMemberAccessExpr.html" title="This class represents an instance of MemberAccessExpr that references all results of an operation." alt="" coords="939,2297,1120,2338"/>
+<area shape="rect" id="node212" title=" " alt="" coords="254,5253,411,5294"/>
+<area shape="rect" id="node213" href="$classmlir_1_1Block.html" title="Block represents an ordered list of Operations." alt="" coords="635,5835,727,5861"/>
+<area shape="rect" id="node214" href="$classmlir_1_1Operation.html" title="Operation is the basic unit of execution within MLIR." alt="" coords="621,4620,741,4647"/>
+<area shape="rect" id="node215" href="$classmlir_1_1IRObjectWithUseList.html" title=" " alt="" coords="238,5827,427,5869"/>
+<area shape="rect" id="node216" href="$classmlir_1_1OpState.html" title="This is the concrete base class that holds the operation pointer and has non&#45;generic methods that onl..." alt="" coords="30,564,138,591"/>
+<area shape="rect" id="node217" href="$classmlir_1_1Op.html" title=" " alt="" coords="237,565,429,592"/>
+<area shape="rect" id="node220" href="$classmlir_1_1Op.html" title="This provides public APIs that all operations should have." alt="" coords="242,499,423,541"/>
+<area shape="rect" id="node218" href="$classmlir_1_1detail_1_1Interface.html" title=" " alt="" coords="579,510,784,581"/>
+<area shape="rect" id="node219" href="$classmlir_1_1OpInterface.html" title="This class represents the base of an operation interface." alt="" coords="943,525,1115,566"/>
+<area shape="rect" id="node221" title=" " alt="" coords="255,3524,410,3551"/>
+<area shape="rect" id="node222" title=" " alt="" coords="55,511,113,537"/>
+</map>
